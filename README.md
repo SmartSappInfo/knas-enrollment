@@ -1,4 +1,4 @@
-# CodeSpring Boilerplate
+# Enrollment Boilerplate
 
 A modern full-stack starter built with Next.js 14, Tailwind CSS, ShadCN UI, Supabase, Drizzle ORM, Clerk authentication and Stripe payments.
 
@@ -169,3 +169,4 @@ If none of these solve your problem, email **usecodespring@gmail.com** with logs
 
 ## License
 Distributed under the MIT License. See [`LICENSE`](license) for more information.
+
